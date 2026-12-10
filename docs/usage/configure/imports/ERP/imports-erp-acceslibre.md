@@ -4,7 +4,7 @@
 
     L'import Acceslibre n'est pas encore implémenté.
 
-    Si vous êtes intéressés par cette fonctionnalité, merci de nous [contacter](../../../contact.md) car nous recherchons des cas d'usages et des collectivités pilotes autour de cette fonctionnalité.
+    Si vous êtes intéressés par cette fonctionnalité, merci de nous [contacter](/contact.md) car nous recherchons des cas d'usages et des collectivités pilotes autour de cette fonctionnalité.
 
 ## Focus sur la licence
 
@@ -16,8 +16,8 @@ L'utilisation de l'import Acceslibre dans Accèslibre Mobilités impose notammen
 * l'attribution : les données finales que vous publierez après utilisation d'Accèslibre Mobilités doivent préciser qu'Acceslibre a été utilisé ainsi que la date de dernière mise à jour des données utilisées.
 Voici à titre indicatif une proposition de formulation d'attribution : [Nom de ma collectivité] - contient des données Acceslibre (mise à jour de février 2023)
 
-Plus d'information sur la page dédiée aux [licences](../../publish/licence.md)
+Plus d'information sur la page dédiée aux [licences](/usage/publish/licence.md)
 
-[point]: ../../img/picto-point.png
-[ligne]: ../../img/picto-ligne.png
-[surface]: ../../img/picto-surface.png
+[point]: /img/picto-point.png
+[ligne]: /img/picto-ligne.png
+[surface]: /img/picto-surface.png

@@ -6,7 +6,7 @@
 
 Il est possible d'importer des données de cheminement piéton d'[OpenStreetMap](https://www.openstreetmap.org) pour initialiser le graphe piéton Accèslibre Mobilités avec les trottoirs et passages piétons déjà renseignées dans OpenStreetMap.
 
-L'étape d'import peut faire gagner un temps significatif de saisie, car [la création du graphe piéton](../../web/graphe.md) est une étape très chronophage et qui a une importance cruciale pour la poursuite du projet. De plus, elle permet de tirer partie des éventuels informations déjà renseignées par les contributeurs OpenStreetMap telles que la nature du revêtement, sa qualité ou encore la présence de marquage des traversées piétonnes.
+L'étape d'import peut faire gagner un temps significatif de saisie, car [la création du graphe piéton](/usage/web/graphe.md) est une étape très chronophage et qui a une importance cruciale pour la poursuite du projet. De plus, elle permet de tirer partie des éventuels informations déjà renseignées par les contributeurs OpenStreetMap telles que la nature du revêtement, sa qualité ou encore la présence de marquage des traversées piétonnes.
 
 ## Prévisualiser les données disponibles
 
@@ -21,7 +21,7 @@ Afin de connaitre la quantité de trottoir et de traversées déjà renseignées
     L'outil [OSMarche](https://osmarche.someware.fr/) permet de visualiser les trottoirs et cheminements piétons d'OpenStreetMap pour une commune donnée.
 
     <figure markdown>
-      ![capture d'écran d'OSMarche'](../../../img/screenshot-osmarche.png)
+      ![capture d'écran d'OSMarche'](/img/screenshot-osmarche.png)
       <figcaption>OSMarche permet de visualiser les différents types de cheminement piéton présents dans OpenStreetMap et fournit des indicateurs chiffrés et illustrés sur les méthodes de cartographie utilisées localement et sur la quantité théorique attendue de km de trottoirs.</figcaption>
     </figure>
 
@@ -30,7 +30,7 @@ Afin de connaitre la quantité de trottoir et de traversées déjà renseignées
     L'outil [Jungle Bus Sidewalker](https://jungle-bus.github.io/sidewalker/) permet de visualiser les trottoirs et cheminements piétons d'OpenStreetMap dans une zone donnée. 
 
     <figure markdown>
-      ![capture d'écran de Jungle Bus Sidewalker](../../../img/screenshot-junglebussidewalker.png)
+      ![capture d'écran de Jungle Bus Sidewalker](/img/screenshot-junglebussidewalker.png)
       <figcaption>Jungle Bus Sidewalker permet de visualiser les différents types de cheminement piéton présents dans OpenStreetMap. En cliquant sur un élément, on peut vérifier ses attributs. 
       
       L'outil propose également quelques fonctionnalités de contrôle qualité et d'édition, ainsi qu'un QR Code pour télécharger un ensemble de quêtes thématiques aux trottoirs et traversées pour l'application [StreetComplete](https://streetcomplete.app/), afin de permettre à des contributeurs débutants de compléter ces attributs simplement.</figcaption>
@@ -45,9 +45,9 @@ Afin de connaitre la quantité de trottoir et de traversées déjà renseignées
     * le fond Topo de Tracestack, disponible sur [openstreetmap.org](https://www.openstreetmap.org/#map=18/48.84941/2.37573&layers=P) (les trottoirs sont affichés en rouge)
     * le [fond de l'association OpenStreetMap France](https://tile.openstreetmap.fr/?zoom=20&lat=44.13504&lon=4.81066&layers=B00000000FFFFFF), qui affiche également les places de parking réservées UFR
 
-    ![capture d'écran d'OSM.org avec le fond Topo](../../../img/screenshot-osmorg.png)
+    ![capture d'écran d'OSM.org avec le fond Topo](/img/screenshot-osmorg.png)
 
-Il est fortement recommandé de réaliser une mise en qualité des données OpenStreetMap avant de réaliser l'import, afin de simplifier le travail de création de graphe. [Notre équipe peut vous accompagner](../../../contact.md) sur ce sujet.
+Il est fortement recommandé de réaliser une mise en qualité des données OpenStreetMap avant de réaliser l'import, afin de simplifier le travail de création de graphe. [Notre équipe peut vous accompagner](/contact.md) sur ce sujet.
 
 ## Détails des données importées
 
@@ -98,8 +98,8 @@ L'utilisation de l'import OpenStreetMap dans Accèslibre Mobilités impose cepen
 * l'attribution : les données finales que vous publierez après utilisation d'Accèslibre Mobilités doivent préciser qu'OpenStreetMap a été utilisé. Voici à titre indicatif une proposition de formulation d'attribution : [Nom de ma collectivité] - contient des données OpenStreetMap
 * le partage à l'identique : les données finales que vous publierez après utilisation d'Accèslibre Mobilités doivent être sous licence ODbL
 
-Plus d'information sur la page dédiée aux [licences](../../publish/licence.md)
+Plus d'information sur la page dédiée aux [licences](/usage/publish/licence.md)
 
 
-[point]: ../../../img/picto-point.png
-[ligne]: ../../../img/picto-ligne.png
+[point]: /img/picto-point.png
+[ligne]: /img/picto-ligne.png

@@ -1,8 +1,8 @@
 # Import de données transport
 
-[point]: ../../../img/picto-point.png
-[ligne]: ../../../img/picto-ligne.png
-[surface]: ../../../img/picto-surface.png
+[point]: /img/picto-point.png
+[ligne]: /img/picto-ligne.png
+[surface]: /img/picto-surface.png
 
 L'import des arrêts de transport permet d'initialiser la base de données d'Accèslibre Mobilités avec des objets de transport.
 
@@ -31,11 +31,11 @@ L'éditeur web permet d'afficher des couches de données externes en superpositi
 Dans ce cas, il est possible d'afficher ce jeu de données et de "recopier" les informations qui nous intéressent.
 
 <figure markdown>
-  ![capture d'écran de Yukaidi](../../../img/yukaidi_custom-layer.png)
+  ![capture d'écran de Yukaidi](/img/yukaidi_custom-layer.png)
   <figcaption>Ici, un jeu de données contenant des points a été ajouté à l'éditeur web sous la forme d'une couche de "données de carte personnalisées" (affiché en rose). On peut alors visualiser la position de chaque point et consulter ses attributs en cliquant dessus.</figcaption>
 </figure>
 
-Vous pouvez réaliser cette étape en toute autonomie : [voir le mode opératoire](../../web/astuces.md/#afficher-des-donnees-tierces).
+Vous pouvez réaliser cette étape en toute autonomie : [voir le mode opératoire](/usage/web/astuces.md/#afficher-des-donnees-tierces).
 
 ### L'intégration du jeu de données à OpenStreetMap
 
@@ -48,10 +48,10 @@ Cette option peut notamment être pertinente si vous disposez d'un jeu de donné
   <figcaption>Il existe déjà des outils pour compléter OpenStreetMap en utilisant les données de transport disponibles en open data.</figcaption>
 </figure>
 
-Notre équipe peut également vous [proposer un accompagnement](../../../contact.md) pour contribuer à OpenStreetMap.
+Notre équipe peut également vous [proposer un accompagnement](/contact.md) pour contribuer à OpenStreetMap.
 
 ### La réalisation d'un nouveau module d'import de données transport
 
 Si vos données sont standardisées ou normalisées ou issues d'un logiciel fréquemment utilisés par les utilisateurs d'Accèslibre Mobilités, il peut être pertinent de créer un nouveau module d'import afin de pouvoir gérer durablement ce format de données.
 
-Notre équipe peut vous [proposer un accompagnement](../../../contact.md) pour créer ce nouveau module d'import.
+Notre équipe peut vous [proposer un accompagnement](/contact.md) pour créer ce nouveau module d'import.

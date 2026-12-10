@@ -4,9 +4,14 @@ repo_url: https://github.com/MTES-MCT/alm-docs/
 repo_name: Github
 site_author: Someware, Jungle Bus, Atipy & Adrien Pavie
 
+validation:
+  links:
+    absolute_links: relative_to_docs
 
 plugins:
-  - search  
+  - search
+  - to-pdf:
+      enabled_if_env: ENABLE_PDF_EXPORT
 
 theme:
   logo: img/logo_alm_white.png
@@ -33,7 +38,7 @@ markdown_extensions:
   - pymdownx.snippets
   - pymdownx.superfences
   - pymdownx.tabbed:
-      alternate_style: true  
+      alternate_style: true
   - admonition
   - md_in_html
 
@@ -46,20 +51,24 @@ nav:
     - Configuration du serveur d'authentification: 'install/configure-auth.md'
   - Utilisation:
     - 'usage/index.md'
-    - Imports: 
-      - 'usage/imports/index.md'
-      - Cheminement: 
-        - 'usage/imports/cheminement/index.md'
-        - OSM : 'usage/imports/cheminement/imports-cheminement-osm.md'
-        - CNIG Accessibilité : 'usage/imports/cheminement/imports-cheminement-cnig.md'
-      - Transport:
-        - 'usage/imports/transport/index.md'
-        - NeTEx : usage/imports/transport/imports-transport-netex.md
-        - OSM : usage/imports/transport/imports-transport-osm.md
-      - ERP:
-        - 'usage/imports/ERP/index.md'
-        - AccesLibre : usage/imports/ERP/imports-erp-acceslibre.md
-        - OSM : usage/imports/ERP/imports-erp-osm.md      
+    - Configuration:
+      - 'usage/configure/index.md'
+      - Emprise et zones de travail: 'usage/configure/working_zones.md'
+      - Imports:
+        - 'usage/configure/imports/index.md'
+        - Cheminement:
+          - 'usage/configure/imports/cheminement/index.md'
+          - OSM : 'usage/configure/imports/cheminement/imports-cheminement-osm.md'
+          - CNIG Accessibilité : 'usage/configure/imports/cheminement/imports-cheminement-cnig.md'
+        - Transport:
+          - 'usage/configure/imports/transport/index.md'
+          - NeTEx : usage/configure/imports/transport/imports-transport-netex.md
+          - OSM : usage/configure/imports/transport/imports-transport-osm.md
+        - ERP:
+          - 'usage/configure/imports/ERP/index.md'
+          - AccesLibre : usage/configure/imports/ERP/imports-erp-acceslibre.md
+          - OSM : usage/configure/imports/ERP/imports-erp-osm.md
+      - Licence des données: 'usage/configure/license.md'
     - Éditeur web:
       - 'usage/web/index.md'
       - Graphe : usage/web/graphe.md
@@ -70,7 +79,7 @@ nav:
       - 'usage/mobile/index.md'
       - Utilisation avancée : usage/mobile/tweak.md
     - Exports: 'usage/exports.md'
-    - Publication des données: 
+    - Publication des données:
         - 'usage/publish/index.md'
         - Licences: 'usage/publish/licence.md'
   - Accompagnement: 'contact.md'

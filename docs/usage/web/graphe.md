@@ -4,7 +4,7 @@ Le graphe piéton désigne le réseau des trottoirs, passages piétons et autres
 
 !!! abstract "Conseil"
 
-    Créer un "bon" graphe piéton est un pré-requis indispensable à la réussite de votre projet de création de données d'accessibilité. Mais le dessin d'un graphe piéton complet est aussi une opération très chronophage : il est donc vivement conseillé d'avoir recours à un [import](../imports/index.md) dès que des données sont pré-existantes.
+    Créer un "bon" graphe piéton est un pré-requis indispensable à la réussite de votre projet de création de données d'accessibilité. Mais le dessin d'un graphe piéton complet est aussi une opération très chronophage : il est donc vivement conseillé d'avoir recours à un [import](/usage/configure/imports/index.md) dès que des données sont pré-existantes.
 
 Voici les différentes étapes à suivre pour créer un bon graphe piéton avec l'éditeur web.
 
@@ -86,6 +86,6 @@ L'aide dans l'éditeur (raccourci clavier `H`) est un guide précieux : elle fou
 
 La [documentation complète du modèle de données WDM](https://gitlab.com/yukaimaps/yukaidi-tagging-schema/-/blob/main/doc/Walk_data_model.md) peut également être utile si vous avez un doute sur comment représenter tel ou tel objet.
 
-[point]: ../../img/picto-point.png
-[ligne]: ../../img/picto-ligne.png
-[surface]: ../../img/picto-surface.png
+[point]: /img/picto-point.png
+[ligne]: /img/picto-ligne.png
+[surface]: /img/picto-surface.png

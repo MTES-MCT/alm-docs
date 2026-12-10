@@ -29,7 +29,7 @@ Afin de vérifier la qualité des données, il est possible sur QGIS d'utiliser 
 [QAcces](https://gitlab.com/someware/qaccess/qaccess).
 
 <figure markdown>
-  ![capture d'écran de QAccess'](../../../img/qaccess_create.png)
+  ![capture d'écran de QAccess'](/img/qaccess_create.png)
   <figcaption>QAccess permet de visualiser le graphe et de le contrôler avant import.
 </figure>
 
@@ -37,7 +37,7 @@ Afin de vérifier la qualité des données, il est possible sur QGIS d'utiliser 
 ## Détails des données importées
 
 L'intégralité des classes d'objet définies par le Standard CNIG Accessibilité sont importées
-dans le [modèle de données d'Accèslibre Mobilités](/datamodel).
+dans le [modèle de données d'Accèslibre Mobilités](/datamodel/index.md).
 
 Pour connaître l'intégralité des règles de conversions appliquées lors de l'import,
 se référer à la

@@ -11,7 +11,7 @@ L'utilisation de l'éditeur web repose sur les principes suivants :
 * Les outils de dessin sont affichés en haut : ils permettent de créer de nouveaux objets (cheminements, ERP, obstacles, etc)
 * Enfin, un menu permet d'accéder à des options plus avancées pour personnaliser l'éditeur
 
-![Capture d'écran de l'éditeur web](../../img/yukaidi_presentation.png)
+![Capture d'écran de l'éditeur web](/img/yukaidi_presentation.png)
 
 Pour créer un nouvel objet, on procédera de la sorte :
 
@@ -33,7 +33,7 @@ Bien que l'utilisation de l'éditeur web soit assez simple et intuitive, il est 
 
     Si vous souhaitez refaire le tutoriel, vous pouvez cliquer à tout moment sur "Aide", puis commencer le guide.
 
-    ![Capture d'écran de l'éditeur web](../../img/yukaidi_launch-tuto.png)
+    ![Capture d'écran de l'éditeur web](/img/yukaidi_launch-tuto.png)
 
 
 Les modifications effectuées dans le tutoriel ne sont jamais sauvegardées et ne viendront pas créer de fausses données sur votre périmètre.
@@ -41,4 +41,4 @@ Les modifications effectuées dans le tutoriel ne sont jamais sauvegardées et n
 Une aide textuelle est également disponible en cliquant sur le bouton "Aide" du menu à droite. Elle détaille le fonctionnement de la navigation et de l'édition ainsi que quelques fonctionnalités avancées.
 Vous pouvez également y accéder avec le raccourci clavier `H`.
 
-![Capture d'écran de l'éditeur web](../../img/yukaidi_help-menu.png)
+![Capture d'écran de l'éditeur web](/img/yukaidi_help-menu.png)

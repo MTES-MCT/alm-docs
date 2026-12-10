@@ -1,6 +1,6 @@
 # Imports
 
-Accèslibre Mobilités propose plusieurs modules d'imports de données, qui permettent d'initialiser le [graphe piéton](../web/graphe.md) avec les données dont vous disposez déjà en interne.
+Accèslibre Mobilités propose plusieurs modules d'imports de données, qui permettent d'initialiser le [graphe piéton](/usage/web/graphe.md) avec les données dont vous disposez déjà en interne.
 
 La phase d'import est facultative : il est possible de créer l'intégralité des données dans Accèslibre Mobilités sans recourir à des imports.
 Cependant, lorsque des données sont préexistantes, il est pertinent de s'appuyer dessus afin :
@@ -32,4 +32,4 @@ Les données de votre SIG ou créées par vos services sont a priori utilisables
 
 De plus, la licence ou les conditions d'utilisation des données importées peuvent avoir un impact sur la licence finale de publication des données d'Accèslibre Mobilités. Le cas typique est la présence d'une clause d'attribution (présente dans les données sous licence ouverte et sous licence ODbL), qui impose d'afficher le nom du fournisseur de données dans les données finales.
 
-Plus d'information sur la page dédiée aux [licences](../publish/licence.md)
+Plus d'information sur la page dédiée aux [licences](/usage/publish/licence.md)

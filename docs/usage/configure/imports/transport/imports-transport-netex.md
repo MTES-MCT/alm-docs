@@ -16,7 +16,7 @@ Le PAN dispose d'un moteur de recherche qui vous permet de rechercher votre terr
 S'il existe uniquement un jeu de données au format GTFS, les conversions automatiques proposées par le point d'accès national vous permettront de télécharger un fichier valide au format NeTEx correspondant.
 
 <figure markdown>
-  ![capture d'écran du PAN](../../../img/screenshot-pan.png)
+  ![capture d'écran du PAN](/img/screenshot-pan.png)
   <figcaption>Sur le PAN, sur la page d'un jeu de données, la colonne de droite vous permet de vérifier le type de données, la licence et la couverture géographique.
   Le lien "détails" vous permet d'obtenir quelques informations sur le nombre d'arrêts, sur la présence d'information d'accessibilité et de visualiser leur position sur une carte.
   Enfin, le lien Télécharger NeTEx vous permet d'obtenir le fichier à utiliser pour l'import Accèslibre Mobilités.
@@ -76,5 +76,5 @@ Chaque jeu de données peut être publié sous une licence qui lui est propre, e
 
     De plus, des conditions similaires à la licence ODbL s'appliqueront aux données finales que vous publierez après utilisation d'Accèslibre Mobilités.
 
-Plus d'information sur la page dédiée aux [licences](../../publish/licence.md)
+Plus d'information sur la page dédiée aux [licences](/usage/publish/licence.md)
 

@@ -6,7 +6,7 @@ L'éditeur web propose par défaut plusieurs fonds de carte et vous permet de ch
 
 Si vous disposez d'un fond de carte plus précis qui n'est pas présent dans la liste, vous pouvez l'ajouter manuellement en toute autonomie, en sélectionnant "Personnalisé" dans le menu "Paramètres du fond de carte".
 
-![Capture d'écran de l'éditeur web](../../img/yukaidi_custom-background.png)
+![Capture d'écran de l'éditeur web](/img/yukaidi_custom-background.png)
 
 Vous pouvez alors renseigner l'adresse des tuiles.
 
@@ -16,7 +16,7 @@ Si vous disposez d'un jeu de données utile pour votre projet et que vous souhai
 
 Pour cela, glissez simplement le jeu de données dans la fenêtre de votre navigateur, ou cochez la case "Données de carte personnalisées" dans le menu "Données cartographiques" à droite.
 
-![Capture d'écran de l'éditeur web](../../img/yukaidi_custom-geojson.png)
+![Capture d'écran de l'éditeur web](/img/yukaidi_custom-geojson.png)
 
 Les données s'affichent alors en rose, et vous pouvez cliquer sur les éléments pour accéder à leurs attributs. Votre graphe n'est pas affecté : si vous souhaitez réutiliser certains éléments, vous devez les recopier.
 
@@ -34,7 +34,7 @@ Les plateformes suivantes sont supportées :
 
 Pour afficher les photos de rues, cochez la plateforme correspondante dans le menu "Données cartographiques" à droite.
 
-![Capture d'écran de l'éditeur web](../../img/yukaidi_panoramax.png)
+![Capture d'écran de l'éditeur web](/img/yukaidi_panoramax.png)
 
 Les positions des photos disponibles s'affichent alors en vert ou orange. En cliquant sur un point, vous pouvez visualiser la photographie correspondante.
 
@@ -42,7 +42,7 @@ Des filtres supplémentaires sont également disponibles dans le menu "Données 
 
 !!! abstract "Conseil"
 
-    Photo-documenter votre territoire avant de lancer votre projet de collecte de données d'accessibilité peut constituer une très bonne stratégie, notamment pour réaliser un graphe piéton de qualité. Notre équipe peut vous [proposer un accompagnement](../../contact.md) pour collecter des photos de rues sur votre territoire.
+    Photo-documenter votre territoire avant de lancer votre projet de collecte de données d'accessibilité peut constituer une très bonne stratégie, notamment pour réaliser un graphe piéton de qualité. Notre équipe peut vous [proposer un accompagnement](/contact.md) pour collecter des photos de rues sur votre territoire.
 
 ## Travailler avec les notes
 
@@ -57,13 +57,13 @@ Vous pouvez par exemple les utiliser pour signaler que vous n'êtes pas certain 
 
 Pour afficher les notes dans l'éditeur, cochez "Notes" dans le menu "Données cartographiques" à droite.
 
-![Capture d'écran de l'éditeur web](../../img/yukaidi_add-notes.png)
+![Capture d'écran de l'éditeur web](/img/yukaidi_add-notes.png)
 
 Vous pouvez alors créer des nouvelles notes grâce au bouton "Ajouter une note" en haut.
 
 Les notes existantes sont également représentées sur la carte sous la forme d'un pictogramme rouge. En cliquant sur une note, vous pouvez visualiser son contenu, ajouter votre propre commentaire, ou fermer la note pour indiquer que vous l'avez traitée.
 
-![Capture d'écran de l'éditeur web](../../img/yukaidi_edit-note.png)
+![Capture d'écran de l'éditeur web](/img/yukaidi_edit-note.png)
 
 Voir aussi :
 

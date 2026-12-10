@@ -39,8 +39,8 @@ L'affichage du graphe et l'envoi des modifications nécessite d'être connecté 
 compte Accèslibre Mobilités. Pour se connecter, ouvrir le menu en haut à gauche et
 cliquez sur "Connexion"
 
-![Capture d'écran du menu principal non connecté](../../img/fieldwork_logged_out.png)
-![Capture d'écran du menu principal connecté](../../img/fieldwork_logged_in.png)
+![Capture d'écran du menu principal non connecté](/img/fieldwork_logged_out.png)
+![Capture d'écran du menu principal connecté](/img/fieldwork_logged_in.png)
 
 
 ## Saisie d'attributs
@@ -48,13 +48,13 @@ cliquez sur "Connexion"
 Un clic sur un élément du graphe permet sa sélection et l'ouverture d'un menu. Choisir "Saisie"
 pour ouvrir le formulaire de saisie.
 
-![Capture d'écran du menu principal de sélection](../../img/fieldwork_select_menu.png)
-![Capture d'écran du formulaire de saisie](../../img/fieldwork_attrs_form_expanded.png)
+![Capture d'écran du menu principal de sélection](/img/fieldwork_select_menu.png)
+![Capture d'écran du formulaire de saisie](/img/fieldwork_attrs_form_expanded.png)
 
 Si besoin de voir la carte lors de la saisie, cliquez sur le chevron en haut du formulaire
 permet de le réduire à la moitié de l'écran.
 
-![Capture d'écran du formulaire réduit](../../img/fieldwork_attrs_form_collapsed.png)
+![Capture d'écran du formulaire réduit](/img/fieldwork_attrs_form_collapsed.png)
 
 
 ## Sauvegarder les modifications
@@ -70,8 +70,8 @@ Lorsqu'un champ est modifié sur le formulaire, deux actions sont possibles :
     pour être appliquée plus tard. Le nombre de modifications en attente est affiché en haut de
     l'écran. Un clic sur le bouton permet de les synchroniser manuellement.
 
-![Capture d'écran du formulaire avec modifications](../../img/fieldwork_attrs_form_save.png)
-![Capture d'écran du bouton de synchronisation](../../img/fieldwork_synchronize_pending.png)
+![Capture d'écran du formulaire avec modifications](/img/fieldwork_attrs_form_save.png)
+![Capture d'écran du bouton de synchronisation](/img/fieldwork_synchronize_pending.png)
 
 Lorsque tous les champs sont saisis sur un élément du graphe, celui-ci passe en bleu
 sur la carte.
@@ -87,8 +87,8 @@ L'élément choisi (en bleu) verra ses attributs vides remplis à partir du prem
 élément sélectionné (en rouge) et son formulaire d'édition s'ouvrira pou permettre
 de modifier avant sauvegarde.
 
-![Capture d'écran du menu de copie](../../img/fieldwork_copy_menu.png)
-![Capture d'écran du formulaire après copie](../../img/fieldwork_copy_form.png)
+![Capture d'écran du menu de copie](/img/fieldwork_copy_menu.png)
+![Capture d'écran du formulaire après copie](/img/fieldwork_copy_form.png)
 
 
 ## Création de nœuds
@@ -99,8 +99,8 @@ est ouvert, un simple clic permet de repositionner le point.
 Lorsque le point est situé sur un tronçon, celui-ci est surligné en bleu et le nouveau
 nœud sera intégré au tronçon.
 
-![Capture d'écran du menu d'ajout de nœud isolé](../../img/fieldwork_create_point_menu.png)
-![Capture d'écran du menu d'ajout de nœud connecté](../../img/fieldwork_create_vertex_menu.png)
+![Capture d'écran du menu d'ajout de nœud isolé](/img/fieldwork_create_point_menu.png)
+![Capture d'écran du menu d'ajout de nœud connecté](/img/fieldwork_create_vertex_menu.png)
 
 Dans le second cas, une option "Couper le cheminement" est ajouté.
 
@@ -113,6 +113,6 @@ son formulaire d'édition.
 Le formulaire permet de consulter l'historique, d'ajouter un commentaire et une photo,
 ainsi que de clôturer la note si nécessaire.
 
-![Capture d'écran d'une note sur la carte](../../img/fieldwork_map_note.png)
-![Capture d'écran du formulaire d'une note](../../img/fieldwork_note_form.png)
+![Capture d'écran d'une note sur la carte](/img/fieldwork_map_note.png)
+![Capture d'écran du formulaire d'une note](/img/fieldwork_note_form.png)
 

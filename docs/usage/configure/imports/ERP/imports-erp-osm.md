@@ -16,7 +16,7 @@ Afin de se faire une idée de la quantité d'ERP déjà renseignées dans OpenSt
 * le fond de carte standard d'[OpenStreetMap.org](https://www.openstreetmap.org/) affiche également les commerces et autres points d'intérêts
 
 <figure markdown>
-![capture d'écran de Wheelmap](../../../img/screenshot-wheelmap.png)
+![capture d'écran de Wheelmap](/img/screenshot-wheelmap.png)
 <figcaption>Wheelmap permet de visualiser les commerces et autres lieux d'intérêt, ainsi que quelques attributs en lien avec l'accessibilité en fauteuil roulant. Le site propose également de compléter ces informations grâce à un formulaire très simple.</figcaption>
 </figure>
 
@@ -54,8 +54,8 @@ L'utilisation de l'import OpenStreetMap dans Accèslibre Mobilités impose cepen
 * l'attribution : les données finales que vous publierez après utilisation d'Accèslibre Mobilités doivent préciser qu'OpenStreetMap a été utilisé. Voici à titre indicatif une proposition de formulation d'attribution : [Nom de ma collectivité] - contient des données OpenStreetMap
 * le partage à l'identique : les données finales que vous publierez après utilisation d'Accèslibre Mobilités doivent être sous licence ODbL
 
-Plus d'information sur la page dédiée aux [licences](../../publish/licence.md)
+Plus d'information sur la page dédiée aux [licences](/usage/publish/licence.md)
 
-[point]: ../../../img/picto-point.png
-[ligne]: ../../../img/picto-ligne.png
-[surface]: ../../../img/picto-surface.png
+[point]: /img/picto-point.png
+[ligne]: /img/picto-ligne.png
+[surface]: /img/picto-surface.png

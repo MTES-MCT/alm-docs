@@ -11,12 +11,12 @@ Il est possible d'importer des données transport d'[OpenStreetMap](https://www.
 L'outil [Jungle Bus Map](https://jungle-bus.github.io/map) permet de prévisualiser les données de transport présentes dans OpenStreetMap, de se faire une idée de leur quantité et de leur qualité et d'estimer l'intérêt de réaliser un import.
 
 <figure markdown>
-  ![capture d'écran de Jungle Bus Map](../../../img/screenshot-junglebusmap.png)
+  ![capture d'écran de Jungle Bus Map](/img/screenshot-junglebusmap.png)
   <figcaption>Jungle Bus Map permet de visualiser les arrêts, les quais, les entrées de métro et les stations, ainsi que quelques uns de leurs attributs dans OpenStreetMap.</figcaption>
 </figure>
 
 Si vous avez les compétences nécessaires, il peut également être pertinent de réaliser une mise en qualité des données OpenStreetMap avant de réaliser l'import, afin de simplifier le travail de création de graphe. 
-<br>Notre équipe peut vous [accompagner](../../../contact.md) sur ce sujet.
+<br>Notre équipe peut vous [accompagner](/contact.md) sur ce sujet.
 
 ## Détails des données importées
 
@@ -38,7 +38,7 @@ Les entrées de gares et bouches de métro sont lues et importées, avec les att
 
     Dans le cas de quai modélisé avec une [relation multipolygone](https://wiki.openstreetmap.org/wiki/FR:Relation:multipolygon), seul le contour extérieur est importé.
 
-    En cas de doute, n'hésitez pas à vous [faire accompagner](../../../contact.md) avant de réaliser l'import OpenStreetMap.
+    En cas de doute, n'hésitez pas à vous [faire accompagner](/contact.md) avant de réaliser l'import OpenStreetMap.
 
 Pour plus d'informations sur les tags et les conversions réalisés, se reporter à la [documentation du module d'import](https://gitlab.com/yukaimaps/yukaimaps-osm2wdm/-/blob/main/doc/osm2wdm.md).
 
@@ -52,4 +52,4 @@ L'utilisation de l'import OpenStreetMap dans Accèslibre Mobilités impose cepen
 * l'attribution : les données finales que vous publierez après utilisation d'Accèslibre Mobilités doivent préciser qu'OpenStreetMap a été utilisé. Voici à titre indicatif une proposition de formulation d'attribution : [Nom de ma collectivité] - contient des données OpenStreetMap
 * le partage à l'identique : les données finales que vous publierez après utilisation d'Accèslibre Mobilités doivent être sous licence ODbL
 
-Plus d'information sur la page dédiée aux [licences](../../publish/licence.md)
+Plus d'information sur la page dédiée aux [licences](/usage/publish/licence.md)

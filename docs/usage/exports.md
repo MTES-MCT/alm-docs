@@ -4,6 +4,8 @@ Une fois que votre collecte est terminée, vous pouvez exporter les données cr�
 
 Plusieurs formats d'export sont disponibles.
 
+![Capture d'écran de la page d'export](/img/app_export_page.png)
+
 ## NeTEx Accessibilité
 
 Le format **NeTEx Accessibilité** est le format d'échange qui a été retenu dans le cadre réglementaire en France pour publier des données d'accessibilité à la fois pour la voirie et pour les transports.
@@ -46,4 +48,4 @@ C'est le format à utiliser pour débugger, ou pour sauvegarder les données de 
 
 Plus d'informations :
 
-- [modèle de données](../../datamodel)
+- [modèle de données](/datamodel/index.md)

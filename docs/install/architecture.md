@@ -1,6 +1,6 @@
 # Présentation des composants
 
-![Architecture Accèslibre Mobilités](../../img/AcceslibreMobilités.drawio.png)
+![Architecture Accèslibre Mobilités](/img/AcceslibreMobilités.drawio.png)
 
 
 ## Le portail
@@ -31,7 +31,7 @@ Il s'agit d'une version modifiée de l'éditeur
 [iD](https://github.com/openstreetmap/iD) développé par la communauté 
 OpenStreetMap.
 
-- [Documentation utilisateur](<../../usage/web>)
+- [Documentation utilisateur](/usage/web/index.md)
 - Dépôt : [Yukaidi](https://gitlab.com/yuakaimaps/yukaidi)
 
 ### L'application mobile
@@ -44,7 +44,7 @@ l'application
 [StreetComplete](https://github.com/streetcomplete/StreetComplete) développée 
 pour la communauté OpenStreetMap.
 
-- [Documentation utilisateur](<../../usage/mobile>)
+- [Documentation utilisateur](/usage/mobile/index.md)
 - Dépôt : [Yukaimaps Android](https://gitlab.com/yuakaimaps/yukaimaps-android)
 
 

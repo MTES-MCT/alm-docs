@@ -7,10 +7,10 @@ Réaliser la collecte des données d'accessibilité à l'échelle d'un territoir
 Un projet typique avec Accèslibre Mobilités est constitué de plusieurs étapes :
 
 * l'installation de l'outil
-* la configuration initiale : pour renseigner la zone géographique concernée, ainsi que les zones de travail
-* les [imports](imports/index.md) : pour initialiser la base de données avec des données déjà existantes en interne ou en open data
+* la [configuration initiale](configure/index.md) : pour renseigner la zone géographique concernée, ainsi que les zones de travail
+* les [imports](configure/imports/index.md) : pour initialiser la base de données avec des données déjà existantes en interne ou en open data
 * la [création du graphe piéton](web/graphe.md) : pour initialiser le réseau des trottoirs et des passages piétons, qui servira de support à la collecte terrain
-* la collecte terrain : pour compléter les attributs d'accessibilité
+* la [collecte terrain](fieldwork/index.md) : pour compléter les attributs d'accessibilité
 * l'export puis la publication des données
 
 La création du graphe piéton se fait dans [l'éditeur web](web/index.md). Il s'agit alors de créer les objets sur lesquelles des informations seront collectées : les arrêts de transport, les trottoirs, les traversées, etc
@@ -21,7 +21,7 @@ La création du graphe piéton se fait dans [l'éditeur web](web/index.md). Il s
     
     Pour faciliter la suite de votre projet, ce graphe devra être le plus complet possible en terme d'objets, et le plus précis possible en terme de positionnement.
 
-[La phase d'import](imports/index.md) peut permettre de raccourcir sensiblement l'étape de création du graphe dans l'éditeur web. En effet, il est possible d'importer des données déjà existantes sur les arrêts de transport, les ERP et les cheminements.
+[La phase d'import](configure/imports/index.md) peut permettre de raccourcir sensiblement l'étape de création du graphe dans l'éditeur web. En effet, il est possible d'importer des données déjà existantes sur les arrêts de transport, les ERP et les cheminements.
 
 Dans certains cas, il peut même être plus pertinent d'ajouter vos données dans OpenStreetMap, d'y créer le graphe piéton puis de réaliser un import OpenStreetMap au lieu d'effectuer la saisie du graphe dans l'éditeur web Accèslibre Mobilités.
 
